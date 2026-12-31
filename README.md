@@ -1,5 +1,7 @@
 # Project X
 
+> **个人分支说明**：本仓库为 [XTLS/Xray-core](https://github.com/XTLS/Xray-core) 的个人同步分支，代码与上游主分支保持同步，未做额外修改。`PROJECT_GUIDE.md` 是个人整理的中文源码导览（面向不熟悉 Go 的读者），仅供学习参考；使用与开发请以上游官方文档为准。
+
 [Project X](https://github.com/XTLS) originates from XTLS protocol, providing a set of network tools such as [Xray-core](https://github.com/XTLS/Xray-core) and [REALITY](https://github.com/XTLS/REALITY).
 
 [README](https://github.com/XTLS/Xray-core#readme) is open, so feel free to submit your project [here](https://github.com/XTLS/Xray-core/pulls).
